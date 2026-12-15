@@ -14,3 +14,7 @@ A phone-first view of Trey's Commander deck catalog: the 6 active decks, 33 desi
 Direct links: `#D1` opens a deck (`#G0-D1.cards` its card list), `#D1.playsheet`, `#SELL`, `#BUY`, `#GIVE`, `#BENCH`, `#GLOSSARY`, `#STACK`. The old `#PLAY-D1` link still opens the D1 Playsheet.
 
 The page is a single self-contained `index.html` (data and card images embedded). Prices are TCGplayer market via Scryfall (Oct 8, 2026; Group 0, Sell, Giveaway and the bench refreshed Oct 11, 2026).
+
+## Deck review pages
+
+- **D5 Jan Jansen:** https://minorrob.github.io/treys-deck-catalog/d5/ shows the current 100-card list. Check Alt on a card, pick a replacement from the owned cards, and tap the email button to send the suggested swaps.
