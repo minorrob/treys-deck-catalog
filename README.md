@@ -17,4 +17,4 @@ The page is a single self-contained `index.html` (data and card images embedded)
 
 ## Deck review pages
 
-- **D5 Jan Jansen:** https://minorrob.github.io/treys-deck-catalog/d5/ shows the current 100-card list. Check Alt on a card, pick a replacement from the owned cards, and tap the email button to send the suggested swaps.
+- **Deck Book (twelve decks):** https://minorrob.github.io/treys-deck-catalog/d5/ covers all twelve current decks on one page: how each plays, its loops, what to bring, and every card. Most decks have a Loop pack switch, and the Queza deck has a Super salt switch. To suggest a change, check Alt on a card, pick a replacement, and tap the email button. Open one deck directly by adding its number, for example `/d5/#D5`.
